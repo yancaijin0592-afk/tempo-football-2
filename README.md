@@ -5,17 +5,17 @@
 ### A Complete 3D 11v11 Offline Football Game Packed Into ONE Single 4.4 MB HTML File
 **Zero Install · 100% Offline · 16 Legendary National Squads · 1–4P Local Multiplayer · Only $1 USDT**
 
-[![Get Full Offline Edition — $1 USDT](https://img.shields.io/badge/⚽%20DOWNLOAD%20OFFLINE%20EDITION-$1%20USDT%20(Instant%20On--Chain)-00C853?style=for-the-badge)](https://tempo-football-store.netlify.app/)
-[![100% Offline HTML5 WebGL](https://img.shields.io/badge/Engine-Three.js%203D%20%2B%202D%20Light-2962FF?style=for-the-badge)](https://tempo-football-store.netlify.app/)
-[![1-4 Players Local](https://img.shields.io/badge/Multiplayer-1--4P%20Keyboard%20%26%20Gamepads-FF6D00?style=for-the-badge)](https://tempo-football-store.netlify.app/)
+[![Get Full Offline Edition — $1 USDT](https://img.shields.io/badge/⚽%20DOWNLOAD%20OFFLINE%20EDITION-$1%20USDT%20(Instant%20On--Chain)-00C853?style=for-the-badge)](https://tempo-football-store.netlify.app/?ref=github)
+[![100% Offline HTML5 WebGL](https://img.shields.io/badge/Engine-Three.js%203D%20%2B%202D%20Light-2962FF?style=for-the-badge)](https://tempo-football-store.netlify.app/?ref=github)
+[![1-4 Players Local](https://img.shields.io/badge/Multiplayer-1--4P%20Keyboard%20%26%20Gamepads-FF6D00?style=for-the-badge)](https://tempo-football-store.netlify.app/?ref=github)
 
 <br/>
 
-<a href="https://tempo-football-store.netlify.app/">
+<a href="https://tempo-football-store.netlify.app/?ref=github">
   <img src="assets/00_cover_keyart.jpg" alt="TEMPO FOOTBALL 2.0 Cover Art" width="820"/>
 </a>
 
-<h3>👉 <a href="https://tempo-football-store.netlify.app/">Get Instant Download ($1 USDT · BEP20 / TRC20 Auto-Verified)</a></h3>
+<h3>👉 <a href="https://tempo-football-store.netlify.app/?ref=github">Get Instant Download ($1 USDT · BEP20 / TRC20 Auto-Verified)</a></h3>
 
 </div>
 
@@ -53,7 +53,7 @@ Unzip, double-click **`Tempo.html`** in Chrome / Edge / Firefox / Safari (Window
 ## 🛒 Instant Download — Only $1 USDT (Permanent DRM-Free Ownership)
 
 1. Visit the official 24/7 automated crypto storefront:  
-   **👉 [https://tempo-football-store.netlify.app/](https://tempo-football-store.netlify.app/)**
+   **👉 [https://tempo-football-store.netlify.app/?ref=github](https://tempo-football-store.netlify.app/?ref=github)**
 2. Send **1 USDT** via **BNB Smart Chain (BEP20 — recommended, ~$0.02 gas)** or **Tron (TRC20)**.
 3. Paste your transaction hash (`TxHash`) — our on-chain verifier checks confirmation automatically in seconds and immediately unlocks both editions (`Tempo-Offline.zip` + `Tempo-Global-Safe.zip`).
 
@@ -69,4 +69,4 @@ Unzip, double-click **`Tempo.html`** in Chrome / Edge / Firefox / Safari (Window
 - **3D 球场 / 2D 轻量一键切换 + 8 秒 5 机位慢动作回放 + 4 大专项训练营**。
 - **自动验链秒发**：一次支付 **1 USDT**（强烈推荐币安链 **BEP20**，手续费仅约 $0.02），填入 `TxHash` 链上核验通过后同时解锁 **中文经典原版 + 中英双语国际版** 永久下载！
 
-👉 **官方 24 小时自动发货商店：[https://tempo-football-store.netlify.app/](https://tempo-football-store.netlify.app/)**
+👉 **官方 24 小时自动发货商店：[https://tempo-football-store.netlify.app/?ref=github](https://tempo-football-store.netlify.app/?ref=github)**
